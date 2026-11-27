@@ -190,3 +190,7 @@ python -m vulnwatch doctor
 - feed `error`：检查网络/代理；`--offline` 可用缓存。
 - dashboard 打不开：确认 `python -m vulnwatch serve` 还在运行，端口未被占用。
 - 计划任务未跑：`schtasks /Query /TN "VulnWatch AI Scan" /V`，检查“上次运行结果”和电源/登录条件。
+
+## License
+
+MIT © 2026 LoidInfinity. See [LICENSE](LICENSE).
