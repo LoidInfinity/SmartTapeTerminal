@@ -1,0 +1,11 @@
+{
+  "days": 3,
+  "max_verify": 40,
+  "max_candidates": 30,
+  "max_deps": 20,
+  "max_apps": 800,
+  "wua_timeout": 180,
+  "project_paths": ["."],
+  "nvd_api_key_env": "NVD_API_KEY",
+  "schedule_time": "09:00"
+}
